@@ -1,4 +1,3 @@
-SutdentManagement System
-Student Name: Ravi
-USN:4GW23CS001
-Department: CSE
+StudentManagment System
+Developed using python.
+Maintained by CSE Students.
